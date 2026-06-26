@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Currículum profesional bilingüe de Gonzalo Flores, docente de inglés y Magíster en Enseñanza de Inglés como Lengua Extranjera.">
+  <title>Gonzalo Flores | Currículum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Inicio">
+      <img src="assets/brand-mark.svg" alt="" width="42" height="42">
+      <span>Gonzalo Flores</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-nav-toggle>
+      <span></span><span></span><span></span>
+      <span class="sr-only">Menú</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Navegación principal" data-nav>
+      <a href="#perfil" data-i18n="nav.profile">Perfil</a>
+      <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+      <a href="#formacion" data-i18n="nav.education">Formación</a>
+      <a href="#certificaciones" data-i18n="nav.certifications">Certificaciones</a>
+      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+    </nav>
+    <div class="language-switch" aria-label="Selector de idioma">
+      <button type="button" class="active" data-lang="es">ES</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Currículum profesional</p>
+        <h1 data-i18n="hero.name">Gonzalo Flores B.</h1>
+        <p class="hero-title" data-i18n="hero.title">Magíster en Enseñanza de Inglés como Lengua Extranjera</p>
+        <p class="hero-summary" data-i18n="hero.summary">Docente de inglés con experiencia en educación escolar, educación superior, coordinación académica, tecnología educativa, inteligencia artificial aplicada a la docencia y traducción profesional.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="mailto:gfloresbasaez@gmail.com" data-i18n="hero.email">Contactar por email</a>
+          <a class="button ghost" href="#experiencia" data-i18n="hero.explore">Ver trayectoria</a>
+        </div>
+        <div class="hero-metrics" aria-label="Resumen profesional">
+          <div>
+            <strong data-i18n="hero.metricYearsValue">20+</strong>
+            <span data-i18n="hero.metricYearsLabel">años de experiencia</span>
+          </div>
+          <div>
+            <strong data-i18n="hero.metricAreasValue">3</strong>
+            <span data-i18n="hero.metricAreasLabel">áreas de especialidad</span>
+          </div>
+          <div>
+            <strong data-i18n="hero.metricLevelValue">C1</strong>
+            <span data-i18n="hero.metricLevelLabel">inglés certificado</span>
+          </div>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="Datos destacados">
+        <div class="monogram" aria-hidden="true">GF</div>
+        <dl>
+          <div>
+            <dt data-i18n="hero.locationLabel">Ubicación</dt>
+            <dd data-i18n="hero.location">Valparaíso, Chile</dd>
+          </div>
+          <div>
+            <dt data-i18n="hero.currentLabel">Actualidad</dt>
+            <dd data-i18n="hero.current">Universidad Adolfo Ibáñez / Colegio Umbral de Curauma</dd>
+          </div>
+          <div>
+            <dt data-i18n="hero.focusLabel">Foco profesional</dt>
+            <dd data-i18n="hero.focus">EFL, TIC, IA educativa y liderazgo académico</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="perfil" class="content-section profile-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="profile.eyebrow">Perfil</p>
+        <h2 data-i18n="profile.title">Vocación docente con mirada innovadora</h2>
+      </div>
+      <div class="profile-grid">
+        <p class="lead" data-i18n="profile.body"></p>
+        <div class="skill-cloud" data-list="competencies"></div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="content-section band soft">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="experience.eyebrow">Experiencia laboral</p>
+        <h2 data-i18n="experience.title">Trayectoria educativa, académica y profesional</h2>
+      </div>
+      <div class="timeline" data-list="experience"></div>
+    </section>
+
+    <section id="formacion" class="content-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="education.eyebrow">Formación académica</p>
+        <h2 data-i18n="education.title">Estudios superiores y especialización docente</h2>
+      </div>
+      <div class="cards-grid" data-list="education"></div>
+    </section>
+
+    <section id="certificaciones" class="content-section band muted">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="certifications.eyebrow">Certificaciones y estudios</p>
+        <h2 data-i18n="certifications.title">Inglés, tecnología educativa e IA</h2>
+      </div>
+      <div class="split-grid">
+        <article>
+          <h3 data-i18n="certifications.englishTitle">Nivel de inglés</h3>
+          <ul class="check-list" data-list="englishCerts"></ul>
+        </article>
+        <article>
+          <h3 data-i18n="certifications.otherTitle">Otros estudios</h3>
+          <ul class="check-list" data-list="otherStudies"></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="cursos" class="content-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="courses.eyebrow">Cursos y seminarios</p>
+        <h2 data-i18n="courses.title">Actualización continua y divulgación docente</h2>
+      </div>
+      <div class="course-list" data-list="courses"></div>
+    </section>
+
+    <section id="reconocimientos" class="content-section band soft">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="recognitions.eyebrow">Reconocimientos</p>
+        <h2 data-i18n="recognitions.title">Mérito académico y trayectoria</h2>
+      </div>
+      <div class="recognition-grid" data-list="recognitions"></div>
+    </section>
+
+    <section id="contacto" class="content-section contact-section">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contacto</p>
+          <h2 data-i18n="contact.title">Conversemos sobre docencia, EFL, tecnología educativa o traducción.</h2>
+          <p data-i18n="contact.references">Referencias profesionales disponibles a solicitud.</p>
+        </div>
+        <a class="button primary" href="mailto:gfloresbasaez@gmail.com">gfloresbasaez@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footer.text">Currículum web de Gonzalo Flores B.</span>
+    <a href="#inicio" data-i18n="footer.back">Volver arriba</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
